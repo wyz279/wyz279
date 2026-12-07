@@ -33,7 +33,7 @@
 整合校園社團資訊、活動與追蹤功能的桌面應用程式，提供學生與社團幹部兩種使用介面。
 
 - **技術**：Java（Swing）、MySQL（JDBC）
-- **我的負責**：WBS 專案規劃、介面與操作流程設計、部分 Java 程式實作
+- **我的負責**：介面與操作流程設計、部分 Java 程式實作
 - 🔗 [系統說明](https://drive.google.com/drive/folders/1ikXXCfl-JFhKA0bpJzLh3kR4-HjWkRvw)
 
 ---

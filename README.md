@@ -18,10 +18,10 @@
 - **我的負責**：ERD 與關聯式綱要設計（含正規化）、後端 API 與對應資料庫、部分頁面前後端串接、專案時程規劃
 - 🔗 [GitHub](https://github.com/wyz279/campushare) ｜ [Demo 影片](https://youtu.be/S3EPfeq8MV8) ｜ [專案說明](https://drive.google.com/drive/folders/1fqpr-RsxH2phTjxOGIHGQuUU-xwD6TtD?usp=drive_link)
 
-### Let's Beat Google 網頁搜尋引擎
+### Let's Beat Google 美食搜尋引擎
 `資料結構` · `2025 秋` · `4 人小組`
 
-以樹狀結構與排序演算法，依關鍵字權重重新排序搜尋結果，模擬搜尋引擎的排序邏輯。
+結合 Gemini 查詢優化與 Google 搜尋結果，爬取網頁及其子連結建立樹狀結構，依關鍵字權重計分並重新排序，打造更精準的美食搜尋。
 
 - **技術**：Java、Spring Boot、Google Custom Search API、Gemini API
 - **我的負責**：建立並管理專案 repo、WBS 進度規劃、排序邏輯實作，並搭配 AI 協作進行除錯與效能優化

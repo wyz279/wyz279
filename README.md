@@ -3,7 +3,7 @@
 政治大學 資訊管理學系 三年級
 📧 wyz894699r@email.com
 
-**技能**：Java、JavaScript、Node.js、MySQL、ERD／資料庫正規化、UML（Activity Diagram）、專案管理（WBS、甘特圖）
+**技能**：Java、JavaScript、Node.js、MySQL、ERD／資料庫正規化、UML（Activity Diagram）、專案管理
 
 ---
 

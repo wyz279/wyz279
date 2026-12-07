@@ -34,7 +34,7 @@
 
 - **技術**：Java（Swing）、MySQL（JDBC）
 - **我負責**：介面與操作流程設計、部分 Java 程式實作
-- 🔗 [專案說明](https://drive.google.com/drive/folders/14_u9HCLedjN9OOguODOTstQQHMN7m0Jj?usp=drive_link)
+- 🔗 [GitHub](https://github.com/wyz279/smart-campus) ｜ [專案說明](https://drive.google.com/drive/folders/14_u9HCLedjN9OOguODOTstQQHMN7m0Jj?usp=drive_link)
 
 ---
 

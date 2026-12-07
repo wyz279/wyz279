@@ -34,7 +34,7 @@
 
 - **技術**：Java（Swing）、MySQL（JDBC）
 - **我的負責**：WBS 專案規劃、介面與操作流程設計、部分 Java 程式實作
-- 🔗 GitHub（整理中） ｜ [系統說明](https://drive.google.com/drive/folders/1ikXXCfl-JFhKA0bpJzLh3kR4-HjWkRvw)
+- 🔗 [系統說明](https://drive.google.com/drive/folders/1ikXXCfl-JFhKA0bpJzLh3kR4-HjWkRvw)
 
 ---
 

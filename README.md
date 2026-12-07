@@ -9,6 +9,28 @@
 
 ## 💻 實作專案
 
+### 龍夢：AI 多角色互動敘事 RPG 🚧 開發中
+`人工智慧實務專題` · `2026 秋` · `6 人小組`
+
+玩家在 2D 世界中與 NPC 自由對話、推進劇情的敘事 RPG。NPC 由共用的 Qwen2.5-7B 基底模型搭配 8 組 LoRA 微調驅動；後端掌控遊戲狀態，模型只能提出候選對話，經審查與規則驗證後才會寫入。
+
+- **技術**：Python、FastAPI、Qwen2.5-7B LoRA 微調、vLLM、Next.js、Phaser、Docker
+- **我負責**（故事規則與 LoRA 訓練）：
+  - 制定故事數值規格（好感度、信任度、篡奪值、真相度），實作三階段劇情推進、支線事件與回合保底機制
+  - 設計 Narrator 判讀 Prompt 與兩輪語意分類，判斷玩家立場與好感度變化
+  - 使用組員整理的訓練資料，訓練門梅司文托、維塔、艾倫、維達利亞等角色的 LoRA，並完成重訓與驗收
+  - 撰寫故事規則測試、Narrator 探測與模型連線測試腳本
+- 🔗 [GitHub](https://github.com/sophia112306/rag-npc-game) ｜ [海報(待修改)](https://example.com/poster) ｜ [Demo(待修改)](https://example.com/demo) ｜ [說明文件(待修改)](https://example.com/docs)
+
+### 忘紀 AI 個人化數位手札 🚧 開發中
+`生成式AI：文字與圖像生成的原理與實務` · `2026 秋` · `個人專案`
+
+像傳訊息一樣隨手記下文字、照片、貼圖與語音，一鍵由 AI 整理成你口吻的圖文手札。資料全部存在瀏覽器，照片不會傳給 AI。
+
+- **技術**：HTML、CSS、JavaScript（純前端）、Groq API、IndexedDB、GitHub Pages
+- **功能**：六種寫作風格與視覺主題、行事曆與關鍵字搜尋、心情追蹤與 AI 月回顧、PNG 匯出與備份
+- 🔗 [線上 Demo](https://wyz279.github.io/wangji/) ｜ [GitHub](https://github.com/wyz279/wangji)
+
 ### CampuShare 校園二手交易平台
 `資料庫管理` · `2026 春` · `5 人小組`
 

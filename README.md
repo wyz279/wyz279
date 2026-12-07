@@ -1,16 +1,57 @@
-## Hi there 👋
+# 吳昀蓁 Wu Yun-Chen
 
-<!--
-**wyz279/wyz279** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+政治大學 資訊管理學系 三年級
+📧 wyz894699r@email.com
 
-Here are some ideas to get you started:
+**技能**：Java、JavaScript、Node.js、MySQL、ERD／資料庫正規化、UML（Activity Diagram）、專案管理（WBS、甘特圖）
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 💻 實作專案
+
+### CampuShare 校園二手交易平台
+`資料庫管理` · `2026 春` · `5 人小組`
+
+整合售物、徵物、換物、贈物四種交易模式的政大校園二手平台，含聊天室、面交預約、雙向評價、信用評分與違規檢舉機制。
+
+- **技術**：Node.js（Express）、MySQL、JavaScript、JWT
+- **我的負責**：ERD 與關聯式綱要設計（含正規化）、後端 API 與對應資料庫、部分頁面前後端串接、專案時程規劃
+- 🔗 [GitHub](https://github.com/wyz279/campushare) ｜ [Demo 影片](https://youtu.be/S3EPfeq8MV8) ｜ [專案文件](https://drive.google.com/drive/folders/1ikXXCfl-JFhKA0bpJzLh3kR4-HjWkRvw)
+
+### Let's Beat Google 網頁搜尋引擎
+`資料結構` · `2025 秋` · `4 人小組`
+
+以樹狀結構與排序演算法，依關鍵字權重重新排序搜尋結果，模擬搜尋引擎的排序邏輯。
+
+- **技術**：Java、Spring Boot、Google Custom Search API、Gemini API
+- **我的負責**：建立並管理專案 repo、WBS 進度規劃、排序邏輯實作，並搭配 AI 協作進行除錯與效能優化
+- 🔗 [GitHub](https://github.com/wyz279/lets-beat-google) ｜ [書面報告](https://drive.google.com/drive/folders/1ikXXCfl-JFhKA0bpJzLh3kR4-HjWkRvw)
+
+### Smart Campus 社團資訊系統
+`程式設計` · `2025 春` · `4 人小組`
+
+整合校園社團資訊、活動與追蹤功能的桌面應用程式，提供學生與社團幹部兩種使用介面。
+
+- **技術**：Java（Swing）、MySQL（JDBC）
+- **我的負責**：WBS 專案規劃、介面與操作流程設計、部分 Java 程式實作
+- 🔗 GitHub（整理中） ｜ [系統說明](https://drive.google.com/drive/folders/1ikXXCfl-JFhKA0bpJzLh3kR4-HjWkRvw)
+
+---
+
+## 📋 企劃與分析專案
+
+### 阿公講古 社區語音導覽網站
+`資訊管理` · `2025 秋` · `6 人小組`
+
+結合語音導覽與景點故事的社區觀光網站提案，以數位方式保存地方文化。
+
+- **我的負責**：使用者需求分析、Business Model、Activity Diagram
+- 🔗 [企劃書與原型展示](https://drive.google.com/drive/folders/1ikXXCfl-JFhKA0bpJzLh3kR4-HjWkRvw)
+
+### JELLYCAT 玩偶真偽辨識系統
+`系統分析與設計` · `2025 秋` · `6 人小組`
+
+針對商品真偽驗證流程的系統提案，運用系統分析工具定義範疇與使用者流程。
+
+- **我的負責**：Project Scope Statement、Activity Diagram
+- 🔗 [系統構想計畫](https://drive.google.com/drive/folders/1ikXXCfl-JFhKA0bpJzLh3kR4-HjWkRvw)

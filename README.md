@@ -3,7 +3,10 @@
 政治大學 資訊管理學系 三年級
 📧 wyz894699@gmail.com
 
-**技能**：Java、JavaScript、Node.js、MySQL、ERD／資料庫正規化、UML（Activity Diagram）、專案管理
+擅長系統分析與規劃，近一年投入 LLM 應用。以下專案多以 AI 協作工具輔助開發，各專案標示我負責的部分。
+
+**技能**：AI 協作開發、LLM 應用（Prompt 設計、LoRA 微調）、Java／Python／SQL 基礎、系統分析（ERD、UML）、專案管理（WBS、甘特圖）
+**語言**：培力英檢 BESTEP 聽讀 B2+、說寫 B2；多益 825
 
 ---
 

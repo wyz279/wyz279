@@ -13,7 +13,7 @@
   - 設計 Narrator 判讀 Prompt 與兩輪語意分類，判斷玩家立場與好感度變化
   - 使用組員整理的訓練資料，訓練門梅司文托、維塔、艾倫、維達利亞等角色的 LoRA，並完成重訓與驗收
   - 撰寫故事規則測試、Narrator 探測與模型連線測試腳本
-- 🔗 [GitHub](https://github.com/sophia112306/rag-npc-game) ｜ [海報](https://drive.google.com/file/d/1Tv4uGuyUx0RZObs6oOJdl9YtJGp2Vnbf/view?usp=drive_link) ｜ [Demo影片](https://drive.google.com/file/d/1bCJMwHa9dULVLnE6UKN7_yzMqqFmxG7-/view?usp=drive_link) 
+- 🔗 [GitHub](https://github.com/sophia112306/rag-npc-game) ｜ [海報](https://drive.google.com/file/d/1Tv4uGuyUx0RZObs6oOJdl9YtJGp2Vnbf/view?usp=drive_link) ｜ [Demo 影片](https://drive.google.com/file/d/1bCJMwHa9dULVLnE6UKN7_yzMqqFmxG7-/view?usp=drive_link) 
 
 ### 忘紀 AI 個人化數位手札 
 `生成式AI：文字與圖像生成的原理與實務` · `2026 秋` · `個人專案`

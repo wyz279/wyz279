@@ -20,8 +20,9 @@
 
 像傳訊息一樣隨手記下文字、照片、貼圖與語音，一鍵由 AI 整理成你口吻的圖文手札。資料全部存在瀏覽器，照片不會傳給 AI。
 
-- **技術**：HTML、CSS、JavaScript（純前端）、Groq API、IndexedDB、GitHub Pages
+- **技術**：HTML、CSS、JavaScript（純前端）、Groq API、GitHub Pages
 - **功能**：六種寫作風格與視覺主題、行事曆與關鍵字搜尋、心情追蹤與 AI 月回顧、PNG 匯出與備份
+- **AI 設計**：要求模型輸出 JSON，程式逐條驗證，不合格附上原因最多重試 3 次；照片不送給 AI，只用前後訊息推測照片內容
 - 🔗 [線上 Demo](https://wyz279.github.io/wangji/) ｜ [GitHub](https://github.com/wyz279/wangji) ｜ [說明影片](https://youtu.be/svaOwBFAuSI) ｜ [說明文件](https://drive.google.com/file/d/1JS1AQZmhgkP58klGhAFM7AHJRoOcESLM/view?usp=drive_link)
 
 ### CampuShare 校園二手交易平台

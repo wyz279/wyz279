@@ -10,12 +10,7 @@
 玩家在 2D 世界中與 NPC 自由對話、推進劇情的敘事 RPG，共 8 個場景、5 種結局。NPC 由共用的 Qwen2.5-7B 基底模型搭配 8 組 LoRA 微調驅動；後端掌控遊戲狀態，模型只能提出候選對話，經審查與規則驗證後才會寫入。
 
 - **專案技術**：Python、FastAPI、SQLite、Qwen2.5-7B LoRA 微調、vLLM、Next.js、Phaser、Docker
-- **我負責**（劇情規則程式實作與 LoRA 訓練；劇情與數值規格由組員設計，訓練資料主要由組員提供）：
-  - 依組員制定的規格，以程式實作好感度、信任度等數值變化、三階段劇情推進、五種結局判斷與回合保底機制，並與組員共同完成支線事件與尾聲
-  - 以 AI 協作撰寫 Narrator 判讀 Prompt 與解析程式，並與組員共同調整兩輪語意分類，判斷玩家立場與好感度變化
-  - 使用組員準備的訓練資料，完成 8 位角色的 LoRA 模型訓練與測試；另補充維達利亞的 40 筆訓練資料並重新訓練
-  - 將場景卡、NPC 自我介紹與開場對話實作到遊戲中
-  - 撰寫故事規則測試、Narrator 探測與模型連線測試腳本
+- **我負責**：依組員設計的劇情與數值規格實作程式（好感度等數值變化、三階段劇情推進、五種結局判斷）、以 AI 協作撰寫 Narrator 判讀 Prompt、訓練 8 位角色的 LoRA 模型（訓練資料主要由組員提供）、撰寫測試腳本
 - 🔗 [GitHub](https://github.com/sophia112306/rag-npc-game) ｜ [海報](https://drive.google.com/file/d/1Tv4uGuyUx0RZObs6oOJdl9YtJGp2Vnbf/view?usp=drive_link) ｜ [Demo 影片](https://drive.google.com/file/d/1bCJMwHa9dULVLnE6UKN7_yzMqqFmxG7-/view?usp=drive_link) ｜ [說明文件](https://drive.google.com/file/d/1ri1M3c_NYpGHfRIzBVkl5_k0fV9ThLON/view?usp=drive_link)
 
 ### 忘紀 AI 個人化數位手札 

@@ -60,7 +60,7 @@
 
 結合語音導覽與景點故事的社區觀光網站提案，以數位方式保存地方文化。
 
-- **我負責**：使用者需求分析、Business Model、Activity Diagram
+- **我負責**：Business Model、Activity Diagram
 - 🔗 [構想計畫及部分實作展示](https://drive.google.com/drive/folders/15vAunu9WweJEXTBTU6g4hiAyf4Rrq85q?usp=drive_link) ｜ [網頁原型（由組員實作）](https://github.com/Adrian-Kao/MIS-Project)
 
 ### JELLYCAT 玩偶真偽辨識系統

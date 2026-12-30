@@ -29,7 +29,7 @@
 整合販售（含贈送）、出租、徵購、徵租多種交易模式的政大校園二手平台，含聊天室、面交預約、雙向評價、信用評分與違規檢舉機制。
 
 - **專案技術**：Node.js（Express）、MySQL、JavaScript、JWT
-- **我負責**：專案時程規劃、ERD 繪製與正規化整理、與組員討論資料表欄位設計、部分後端 API 及其資料庫串接、一個頁面的前後端串接，並以 AI 協作產生程式碼與除錯
+- **我負責**：專案時程規劃、ERD 繪製與正規化整理、與組員討論資料表欄位設計、部分後端 API 及其資料庫串接、檢舉審核頁面的前後端串接，並以 AI 協作產生程式碼與除錯
 - 🔗 [GitHub](https://github.com/wyz279/campushare) ｜ [Demo 影片](https://youtu.be/S3EPfeq8MV8) ｜ [專案說明](https://drive.google.com/drive/folders/1fqpr-RsxH2phTjxOGIHGQuUU-xwD6TtD?usp=drive_link)
 
 ### Let's Beat Google 美食搜尋引擎
